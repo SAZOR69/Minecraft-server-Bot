@@ -1,0 +1,48 @@
+# Minecraft Server Configuration
+server:
+  host: "Bach00.aternos.me"  # Change to your server IP/domain
+  port: 32917        # Default Minecraft port
+  version: "1.19.4"  # Minecraft version (e.g., 1.20.1, 1.19.4, 1.18.2, 1.21.10)
+
+# Bot Account Settings
+bot:
+  username: "Bachoo"  # Bot username
+  auth: "offline"      # Authentication type: "offline", "microsoft", or "mojang"
+  # For online mode servers with Microsoft/Mojang auth, you'll need to provide credentials
+
+# Bot Behavior Settings
+behavior:
+  auto_reconnect: true           # Automatically reconnect if disconnected
+  reconnect_delay: 20             # Seconds to wait before reconnecting
+  max_reconnect_attempts: 0      # 0 = infinite reconnection attempts
+  
+  # Human-like Behavior Settings
+  movement_enabled: true         # Move around like a real player
+  movement_interval: 2          # Seconds between movement actions
+  look_around: true              # Randomly look around
+  natural_movement: true         # Use more natural movement patterns (walk, sprint, sneak, jump)
+  
+  # Auto Chat Settings
+  auto_chat_enabled: true        # Send periodic chat messages
+  chat_interval_min: 60          # Minimum seconds between messages
+  chat_interval_max: 180         # Maximum seconds between messages
+  chat_messages:                 # Random messages to send
+    - "100 rupee ki pepsi taha bhai sexy"
+    - "Pakoora"
+    - "100 rupee ki pepsi SAZOR bhai sexy"
+  
+  # Server Monitoring
+  health_check_interval: 60      # Seconds between server status checks
+
+# Logging Settings
+logging:
+  console_output: true           # Show logs in console
+  log_file: "bot.log"           # Log file name
+  log_level: "INFO"             # DEBUG, INFO, WARNING, ERROR
+  show_chat: true               # Display in-game chat messages
+
+# Advanced Settings (Optional)
+advanced:
+  hide_errors: false            # Hide detailed error messages
+  chat_on_connect: true         # Send a message when bot connects
+  connect_message: "Bachoo server"

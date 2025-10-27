@@ -1,0 +1,222 @@
+2025-10-27 15:11:27 [INFO] [36m============================================================[0m
+2025-10-27 15:11:27 [INFO] [36m  Minecraft AFK Bot - Server Monitor[0m
+2025-10-27 15:11:27 [INFO] [36m============================================================[0m
+2025-10-27 15:11:27 [INFO] [37mServer: localhost:25565[0m
+2025-10-27 15:11:27 [INFO] [37mUsername: AFK_Bot[0m
+2025-10-27 15:11:27 [INFO] [37mVersion: 1.20.1[0m
+2025-10-27 15:11:27 [INFO] [36m============================================================[0m
+2025-10-27 15:11:27 [INFO] [36mInitializing Minecraft bot...[0m
+2025-10-27 15:11:27 [INFO] [32mBot created successfully[0m
+2025-10-27 15:11:27 [INFO] [32mBot is now running. Press Ctrl+C to stop.[0m
+2025-10-27 15:11:28 [INFO] [36mAttempting to reconnect in 5 seconds... (Attempt 1)[0m
+2025-10-27 15:11:33 [INFO] [36mInitializing Minecraft bot...[0m
+2025-10-27 15:11:34 [INFO] [32mBot created successfully[0m
+2025-10-27 15:11:34 [INFO] [32mReconnected! Continuing operation...[0m
+2025-10-27 15:12:55 [INFO] [36m============================================================[0m
+2025-10-27 15:12:55 [INFO] [36m  Minecraft AFK Bot - Server Monitor[0m
+2025-10-27 15:12:55 [INFO] [36m============================================================[0m
+2025-10-27 15:12:55 [INFO] [37mServer: localhost:25565[0m
+2025-10-27 15:12:55 [INFO] [37mUsername: AFK_Bot[0m
+2025-10-27 15:12:55 [INFO] [37mVersion: 1.20.1[0m
+2025-10-27 15:12:55 [INFO] [36m============================================================[0m
+2025-10-27 15:12:55 [INFO] [36mInitializing Minecraft bot...[0m
+2025-10-27 15:12:55 [INFO] [32mBot created successfully[0m
+2025-10-27 15:12:55 [INFO] [32mBot is now running. Press Ctrl+C to stop.[0m
+2025-10-27 15:12:56 [INFO] [36mAttempting to reconnect in 5 seconds... (Attempt 1)[0m
+2025-10-27 15:13:01 [INFO] [36mInitializing Minecraft bot...[0m
+2025-10-27 15:13:01 [INFO] [32mBot created successfully[0m
+2025-10-27 15:13:01 [INFO] [32mReconnected! Continuing operation...[0m
+2025-10-27 15:13:10 [INFO] [36m============================================================[0m
+2025-10-27 15:13:10 [INFO] [36m  Minecraft AFK Bot - Server Monitor[0m
+2025-10-27 15:13:10 [INFO] [36m============================================================[0m
+2025-10-27 15:13:10 [INFO] [37mServer: localhost:25565[0m
+2025-10-27 15:13:10 [INFO] [37mUsername: AFK_Bot[0m
+2025-10-27 15:13:10 [INFO] [37mVersion: 1.20.1[0m
+2025-10-27 15:13:10 [INFO] [36m============================================================[0m
+2025-10-27 15:13:10 [INFO] [36mInitializing Minecraft bot...[0m
+2025-10-27 15:13:11 [INFO] [32mBot created successfully[0m
+2025-10-27 15:13:11 [INFO] [32mBot is now running. Press Ctrl+C to stop.[0m
+2025-10-27 15:13:12 [INFO] [36mAttempting to reconnect in 5 seconds... (Attempt 1)[0m
+2025-10-27 15:13:17 [INFO] [36mInitializing Minecraft bot...[0m
+2025-10-27 15:13:17 [INFO] [32mBot created successfully[0m
+2025-10-27 15:13:17 [INFO] [32mReconnected! Continuing operation...[0m
+2025-10-27 15:15:02 [INFO] [36m============================================================[0m
+2025-10-27 15:15:02 [INFO] [36m  Minecraft AFK Bot - Server Monitor[0m
+2025-10-27 15:15:02 [INFO] [36m============================================================[0m
+2025-10-27 15:15:02 [INFO] [37mServer: Bach00.aternos.me:32917[0m
+2025-10-27 15:15:02 [INFO] [37mUsername: AFK_Bot[0m
+2025-10-27 15:15:02 [INFO] [37mVersion: 1.20.1[0m
+2025-10-27 15:15:02 [INFO] [36m============================================================[0m
+2025-10-27 15:15:02 [INFO] [36mInitializing Minecraft bot...[0m
+2025-10-27 15:15:02 [INFO] [32mBot created successfully[0m
+2025-10-27 15:15:02 [INFO] [32mBot is now running. Press Ctrl+C to stop.[0m
+2025-10-27 15:15:03 [ERROR] [31mBot error: Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:218:20) {
+  errno: -104,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}[0m
+2025-10-27 15:15:03 [WARNING] [33mBot disconnected. Reason: socketClosed[0m
+2025-10-27 15:15:03 [INFO] [36mAttempting to reconnect in 5 seconds... (Attempt 1)[0m
+2025-10-27 15:15:08 [INFO] [36mInitializing Minecraft bot...[0m
+2025-10-27 15:15:08 [INFO] [32mBot created successfully[0m
+2025-10-27 15:15:08 [INFO] [32mReconnected! Continuing operation...[0m
+2025-10-27 15:15:12 [INFO] [32m✓ Bot logged in as: AFK_Bot[0m
+2025-10-27 15:15:12 [INFO] [32m✓ Bot spawned in the world[0m
+2025-10-27 15:15:13 [INFO] [36mNatural movement system started[0m
+2025-10-27 15:15:13 [INFO] [36mAuto-chat system started[0m
+2025-10-27 15:17:47 [INFO] [32m[BOT CHAT] Sent: Anyone need help?[0m
+2025-10-27 15:19:38 [WARNING] [33mLow health detected[0m
+2025-10-27 15:19:38 [WARNING] [31mBot died! Respawning...[0m
+2025-10-27 15:19:38 [INFO] [32m✓ Bot spawned in the world[0m
+2025-10-27 15:19:39 [INFO] [36mNatural movement system started[0m
+2025-10-27 15:19:39 [INFO] [36mAuto-chat system started[0m
+2025-10-27 15:20:20 [INFO] [32m[BOT CHAT] Sent: back[0m
+2025-10-27 15:20:23 [WARNING] [33mBot disconnected. Reason: socketClosed[0m
+2025-10-27 15:20:23 [INFO] [36mAttempting to reconnect in 5 seconds... (Attempt 1)[0m
+2025-10-27 15:20:28 [INFO] [36mInitializing Minecraft bot...[0m
+2025-10-27 15:20:28 [INFO] [32mBot created successfully[0m
+2025-10-27 15:20:28 [INFO] [32mReconnected! Continuing operation...[0m
+2025-10-27 15:20:29 [ERROR] [31mBot error: Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:218:20) {
+  errno: -104,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}[0m
+2025-10-27 15:20:29 [WARNING] [33mBot disconnected. Reason: socketClosed[0m
+2025-10-27 15:20:29 [INFO] [36mAttempting to reconnect in 5 seconds... (Attempt 2)[0m
+2025-10-27 15:20:34 [INFO] [36mInitializing Minecraft bot...[0m
+2025-10-27 15:20:34 [INFO] [32mBot created successfully[0m
+2025-10-27 15:20:34 [INFO] [32mReconnected! Continuing operation...[0m
+2025-10-27 15:20:35 [INFO] [32m✓ Bot logged in as: AFK_Bot[0m
+2025-10-27 15:20:35 [INFO] [32m✓ Bot spawned in the world[0m
+2025-10-27 15:20:36 [INFO] [36mNatural movement system started[0m
+2025-10-27 15:20:36 [INFO] [36mAuto-chat system started[0m
+2025-10-27 15:30:39 [INFO] [36m============================================================[0m
+2025-10-27 15:30:39 [INFO] [36m  Minecraft AFK Bot - Server Monitor[0m
+2025-10-27 15:30:39 [INFO] [36m============================================================[0m
+2025-10-27 15:30:39 [INFO] [37mServer: Bach00.aternos.me:32917[0m
+2025-10-27 15:30:39 [INFO] [37mUsername: Bachoo[0m
+2025-10-27 15:30:39 [INFO] [37mVersion: 1.21.10[0m
+2025-10-27 15:30:39 [INFO] [36m============================================================[0m
+2025-10-27 15:30:39 [INFO] [36mInitializing Minecraft bot...[0m
+2025-10-27 15:30:40 [ERROR] [31mFailed to create bot: ('createBot', 'Error: unsupported protocol version: 1.21.10\n    at Object.createClient (/home/runner/workspace/node_modules/minecraft-protocol/src/createClient.js:30:22)\n    at Object.createBot (/home/runner/workspace/node_modules/mineflayer/lib/loader.js:99:35)\n    at Bridge.call (/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/js/bridge.js:136:42)\n    at Bridge.onMessage (/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/js/bridge.js:231:25)\n    at Socket.<anonymous> (/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/js/bridge.js:292:18)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)\n    at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)')[0m
+2025-10-27 15:30:40 [ERROR] ('createBot', 'Error: unsupported protocol version: 1.21.10\n    at Object.createClient (/home/runner/workspace/node_modules/minecraft-protocol/src/createClient.js:30:22)\n    at Object.createBot (/home/runner/workspace/node_modules/mineflayer/lib/loader.js:99:35)\n    at Bridge.call (/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/js/bridge.js:136:42)\n    at Bridge.onMessage (/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/js/bridge.js:231:25)\n    at Socket.<anonymous> (/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/js/bridge.js:292:18)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)\n    at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)')
+Traceback (most recent call last):
+  File "/home/runner/workspace/minecraft_bot.py", line 95, in create_bot
+    self.bot = self.mineflayer.createBot(bot_options)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/proxy.py", line 218, in __call__
+    else self._exe.callProp(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/proxy.py", line 158, in callProp
+    resp = self.pcall(ffid, "call", method, args, timeout=timeout, forceRefs=forceRefs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/proxy.py", line 146, in pcall
+    raise JavaScriptError(attr, res["error"])
+javascript.errors.JavaScriptError: ('createBot', 'Error: unsupported protocol version: 1.21.10\n    at Object.createClient (/home/runner/workspace/node_modules/minecraft-protocol/src/createClient.js:30:22)\n    at Object.createBot (/home/runner/workspace/node_modules/mineflayer/lib/loader.js:99:35)\n    at Bridge.call (/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/js/bridge.js:136:42)\n    at Bridge.onMessage (/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/js/bridge.js:231:25)\n    at Socket.<anonymous> (/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/js/bridge.js:292:18)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)\n    at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)')
+2025-10-27 15:30:40 [ERROR] Failed to start bot. Check your configuration.
+2025-10-27 15:31:43 [INFO] [36m============================================================[0m
+2025-10-27 15:31:43 [INFO] [36m  Minecraft AFK Bot - Server Monitor[0m
+2025-10-27 15:31:43 [INFO] [36m============================================================[0m
+2025-10-27 15:31:43 [INFO] [37mServer: Bach00.aternos.me:32917[0m
+2025-10-27 15:31:43 [INFO] [37mUsername: Bachoo[0m
+2025-10-27 15:31:43 [INFO] [37mVersion: 1.21.10[0m
+2025-10-27 15:31:43 [INFO] [36m============================================================[0m
+2025-10-27 15:31:43 [INFO] [36mInitializing Minecraft bot...[0m
+2025-10-27 15:31:43 [ERROR] [31mFailed to create bot: ('createBot', 'Error: unsupported protocol version: 1.21.10\n    at Object.createClient (/home/runner/workspace/node_modules/minecraft-protocol/src/createClient.js:30:22)\n    at Object.createBot (/home/runner/workspace/node_modules/mineflayer/lib/loader.js:99:35)\n    at Bridge.call (/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/js/bridge.js:136:42)\n    at Bridge.onMessage (/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/js/bridge.js:231:25)\n    at Socket.<anonymous> (/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/js/bridge.js:292:18)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)\n    at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)')[0m
+2025-10-27 15:31:43 [ERROR] ('createBot', 'Error: unsupported protocol version: 1.21.10\n    at Object.createClient (/home/runner/workspace/node_modules/minecraft-protocol/src/createClient.js:30:22)\n    at Object.createBot (/home/runner/workspace/node_modules/mineflayer/lib/loader.js:99:35)\n    at Bridge.call (/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/js/bridge.js:136:42)\n    at Bridge.onMessage (/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/js/bridge.js:231:25)\n    at Socket.<anonymous> (/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/js/bridge.js:292:18)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)\n    at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)')
+Traceback (most recent call last):
+  File "/home/runner/workspace/minecraft_bot.py", line 95, in create_bot
+    self.bot = self.mineflayer.createBot(bot_options)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/proxy.py", line 218, in __call__
+    else self._exe.callProp(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/proxy.py", line 158, in callProp
+    resp = self.pcall(ffid, "call", method, args, timeout=timeout, forceRefs=forceRefs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/proxy.py", line 146, in pcall
+    raise JavaScriptError(attr, res["error"])
+javascript.errors.JavaScriptError: ('createBot', 'Error: unsupported protocol version: 1.21.10\n    at Object.createClient (/home/runner/workspace/node_modules/minecraft-protocol/src/createClient.js:30:22)\n    at Object.createBot (/home/runner/workspace/node_modules/mineflayer/lib/loader.js:99:35)\n    at Bridge.call (/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/js/bridge.js:136:42)\n    at Bridge.onMessage (/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/js/bridge.js:231:25)\n    at Socket.<anonymous> (/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/javascript/js/bridge.js:292:18)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)\n    at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)')
+2025-10-27 15:31:43 [ERROR] Failed to start bot. Check your configuration.
+2025-10-27 15:32:15 [INFO] [36m============================================================[0m
+2025-10-27 15:32:15 [INFO] [36m  Minecraft AFK Bot - Server Monitor[0m
+2025-10-27 15:32:15 [INFO] [36m============================================================[0m
+2025-10-27 15:32:15 [INFO] [37mServer: Bach00.aternos.me:32917[0m
+2025-10-27 15:32:15 [INFO] [37mUsername: Bachoo[0m
+2025-10-27 15:32:15 [INFO] [37mVersion: 1.19.4[0m
+2025-10-27 15:32:15 [INFO] [36m============================================================[0m
+2025-10-27 15:32:15 [INFO] [36mInitializing Minecraft bot...[0m
+2025-10-27 15:32:16 [INFO] [32mBot created successfully[0m
+2025-10-27 15:32:16 [INFO] [32mBot is now running. Press Ctrl+C to stop.[0m
+2025-10-27 15:32:16 [ERROR] [31mBot error: Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:218:20) {
+  errno: -104,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}[0m
+2025-10-27 15:32:16 [WARNING] [33mBot disconnected. Reason: socketClosed[0m
+2025-10-27 15:32:17 [INFO] [36mAttempting to reconnect in 20 seconds... (Attempt 1)[0m
+2025-10-27 15:32:37 [INFO] [36mInitializing Minecraft bot...[0m
+2025-10-27 15:32:37 [INFO] [32mBot created successfully[0m
+2025-10-27 15:32:37 [INFO] [32mReconnected! Continuing operation...[0m
+2025-10-27 15:32:37 [INFO] [32m✓ Bot logged in as: Bachoo[0m
+2025-10-27 15:32:38 [INFO] [32m✓ Bot spawned in the world[0m
+2025-10-27 15:32:39 [INFO] [36mNatural movement system started[0m
+2025-10-27 15:32:39 [INFO] [36mAuto-chat system started[0m
+2025-10-27 15:34:48 [INFO] [32m[BOT CHAT] Sent: 100 rupee ki pepsi SAZOR bhai sexy[0m
+2025-10-27 15:36:46 [INFO] [32m[BOT CHAT] Sent: 100 rupee ki pepsi SAZOR bhai sexy[0m
+2025-10-27 15:37:52 [WARNING] [31mBot was kicked! Reason: {"color":"green","extra":[{"text":"\n"},{"color":"gray","text":"Please reconnect to join."}],"text":"This server is online."}[0m
+2025-10-27 15:37:52 [WARNING] [33mBot disconnected. Reason: socketClosed[0m
+2025-10-27 15:37:53 [INFO] [36mAttempting to reconnect in 20 seconds... (Attempt 1)[0m
+2025-10-27 15:38:13 [INFO] [36mInitializing Minecraft bot...[0m
+2025-10-27 15:38:13 [INFO] [32mBot created successfully[0m
+2025-10-27 15:38:13 [INFO] [32mReconnected! Continuing operation...[0m
+2025-10-27 15:38:13 [ERROR] [31mBot error: Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:218:20) {
+  errno: -104,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}[0m
+2025-10-27 15:38:13 [WARNING] [33mBot disconnected. Reason: socketClosed[0m
+2025-10-27 15:38:14 [INFO] [36mAttempting to reconnect in 20 seconds... (Attempt 2)[0m
+2025-10-27 15:38:34 [INFO] [36mInitializing Minecraft bot...[0m
+2025-10-27 15:38:34 [INFO] [32mBot created successfully[0m
+2025-10-27 15:38:34 [INFO] [32mReconnected! Continuing operation...[0m
+2025-10-27 15:38:34 [ERROR] [31mBot error: Error: This server is version 1.21.10, you are using version 1.19.4, please specify the correct version in the options.
+    at Client.<anonymous> (/home/runner/workspace/node_modules/minecraft-protocol/src/client/versionChecking.js:27:26)
+    at Client.emit (node:events:536:35)
+    at emitPacket (/home/runner/workspace/node_modules/minecraft-protocol/src/client.js:84:12)
+    at FullPacketParser.<anonymous> (/home/runner/workspace/node_modules/minecraft-protocol/src/client.js:113:9)
+    at FullPacketParser.emit (node:events:524:28)
+    at addChunk (/home/runner/workspace/node_modules/readable-stream/lib/internal/streams/readable.js:323:12)
+    at readableAddChunk (/home/runner/workspace/node_modules/readable-stream/lib/internal/streams/readable.js:300:9)
+    at Readable.push (/home/runner/workspace/node_modules/readable-stream/lib/internal/streams/readable.js:246:10)
+    at FullPacketParser._transform (/home/runner/workspace/node_modules/protodef/src/serializer.js:89:10)
+    at Transform._write (/home/runner/workspace/node_modules/readable-stream/lib/internal/streams/transform.js:153:8)[0m
+2025-10-27 15:38:34 [WARNING] [31mBot was kicked! Reason: "Outdated client! Please use 1.21.10"[0m
+2025-10-27 15:38:34 [WARNING] [33mBot disconnected. Reason: differentVersionError[0m
+2025-10-27 15:38:35 [INFO] [36mAttempting to reconnect in 20 seconds... (Attempt 3)[0m
+2025-10-27 15:38:55 [INFO] [36mInitializing Minecraft bot...[0m
+2025-10-27 15:38:55 [INFO] [32mBot created successfully[0m
+2025-10-27 15:38:55 [INFO] [32mReconnected! Continuing operation...[0m
+2025-10-27 15:38:55 [ERROR] [31mBot error: Error: connect ECONNREFUSED 185.107.192.169:32917
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16) {
+  errno: -111,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '185.107.192.169',
+  port: 32917
+}[0m
+2025-10-27 15:38:55 [WARNING] [33mBot disconnected. Reason: socketClosed[0m
+2025-10-27 15:38:56 [INFO] [36mAttempting to reconnect in 20 seconds... (Attempt 4)[0m
+2025-10-27 15:39:16 [INFO] [36mInitializing Minecraft bot...[0m
+2025-10-27 15:39:16 [INFO] [32mBot created successfully[0m
+2025-10-27 15:39:16 [INFO] [32mReconnected! Continuing operation...[0m
+2025-10-27 15:39:16 [INFO] [32m✓ Bot logged in as: Bachoo[0m
+2025-10-27 15:39:17 [INFO] [32m✓ Bot spawned in the world[0m
+2025-10-27 15:39:18 [INFO] [36mNatural movement system started[0m
+2025-10-27 15:39:18 [INFO] [36mAuto-chat system started[0m
+2025-10-27 15:41:14 [INFO] [32m[BOT CHAT] Sent: 100 rupee ki pepsi SAZOR bhai sexy[0m
+2025-10-27 15:43:00 [INFO] [32m[BOT CHAT] Sent: 100 rupee ki pepsi SAZOR bhai sexy[0m
